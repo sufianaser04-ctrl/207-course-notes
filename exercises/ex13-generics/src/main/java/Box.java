@@ -18,7 +18,6 @@ public class Box<T> {
    * @param item the value to store
    */
   public void set(T item) {
-    // TODO: store item in this box's field (mind the shadowing — use `this`).
     this.item = item;
   }
 
@@ -28,8 +27,7 @@ public class Box<T> {
    * @return the stored value
    */
   public T get() {
-    // TODO
-    return null;
+    return this.item;
   }
 
   /**
@@ -38,8 +36,8 @@ public class Box<T> {
    * @return true iff no item has been stored
    */
   public boolean isEmpty() {
-    // TODO
-    return this.item == null;  }
+    return this.item == null;
+  }
 
   /**
    * Returns the larger of {@code a} and {@code b}. The bound
@@ -52,7 +50,6 @@ public class Box<T> {
    * @return whichever of a and b is greater (a if they are equal)
    */
   public static <T extends Comparable<T>> T max(T a, T b) {
-    // TODO: use a.compareTo(b) to decide which to return.
     return (a.compareTo(b) >= 0) ? a : b;
   }
 }
