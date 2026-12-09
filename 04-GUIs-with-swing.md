@@ -99,7 +99,7 @@ Here we create the first name `JLabel` and `JTextField` and add them to a `JPane
     firstNamePanel.add(new JLabel("First Name:"));
     firstNamePanel.add(new JTextField(10));
 ```
-By default, `JPanel` contents flow left to right. You can set a `JPanel` to display its contents vertically instead.
+By default, `JPanel` contents   flow left to right. You can set a `JPanel` to display its contents vertically instead.
 Here, we create the main `JPanel`, set its layout to vertical (on the Y axis), and add the three nested `JPanel`s.
 
 ```java
